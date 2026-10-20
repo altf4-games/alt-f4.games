@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import HomePage from './components/HomePage';
 import SilentHousePP from './privacy-policy/SilentHousePP';
+import ThirdwheelPP from './privacy-policy/ThirdwheelPP';
 import { GameDetails } from './components/GamesSection';
 
 // Color scheme constants
@@ -182,6 +183,7 @@ const App = () => {
         <Route path="/" element={<HomePage />} />
         <Route path="/games/:gameId" element={<GameDetails games={games} />} />
         <Route path="/games/silent-house/privacy-policy" element={<SilentHousePP />} />
+        <Route path="/games/THIRDWHEEL/privacy-policy" element={<ThirdwheelPP />} />
       </Routes>
     </div>
   );

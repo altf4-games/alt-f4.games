@@ -1,8 +1,8 @@
 import { 
-  Github, 
   Terminal,
   Mail,
 } from 'lucide-react';
+import Github from './icons/Github';
 
 const Footer = () => {
   return (

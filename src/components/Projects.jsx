@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Star, Download, Github } from 'lucide-react';
+import { Star, Download } from 'lucide-react';
+import Github from './icons/Github';
 
 const GitHubProjects = () => {
   const [repositories, setRepositories] = useState([]);

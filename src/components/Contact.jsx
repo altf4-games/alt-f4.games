@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import emailjs from '@emailjs/browser';
-import { Github, Terminal, Monitor, Mail } from 'lucide-react';
+import { Terminal, Monitor, Mail } from 'lucide-react';
+import Github from './icons/Github';
 
 const ContactSection = () => {
   const sendEmail = (e) => {

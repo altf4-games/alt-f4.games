@@ -20,7 +20,7 @@
     "react-bootstrap": "^2.10.10",
     "react-bootstrap-icons": "^1.11.6",
     "react-dom": "^19.3.1",
-    "react-ga4": "^2.1.0",
+    "react-ga4": "^3.0.1",
     "react-markdown": "^9.0.1",
     "react-router-dom": "^7.18.7",
     "react-syntax-highlighter": "^16.1.2",
